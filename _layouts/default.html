@@ -2,17 +2,19 @@
 <!-- layout: compress -->
 ---
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="pt-BR" data-bs-theme="dark">
   {% include head.html %}
-  <body class="page {{page.bodyClass}}">
-    <div class="container">
+  <body class="page{% if page.layout == 'post' %} editorial-post-page{% elsif page.layout == 'tag' %} editorial-tag-page{% endif %}{% if page.bodyClass %} {{ page.bodyClass }}{% endif %}">
+    <div class="editorial-shell">
       {% include header.html %}
-      <main>
+      <main id="main-content">
         {{ content }}
       </main>
       {% include footer.html %}
-      {% include back-to-top-buttom.html %}
+      {% unless page.layout == 'home' %}
+        {% include back-to-top-buttom.html %}
+      {% endunless %}
     </div>
     {% include scripts.html %}
-      </body>
+  </body>
 </html>

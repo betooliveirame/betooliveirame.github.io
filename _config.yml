@@ -4,6 +4,7 @@ title: Herbert de Oliveira (Beto)
 email: betooliveirame@icloud.com
 description: Insights sobre Tecnologia, E-commerce e Mercados Digitais
 baseurl: ""
+timezone: Etc/UTC
 twitter_username: betooliveirame
 github_username:  betoliveirame
 paginate: 5
@@ -38,10 +39,23 @@ exclude:
 
 nav:
   - title: Arquivo
-    url: /archive
+    url: /archive.html
 
   - title: Sobre
-    url: /about
+    url: /about.html
+
+social_links:
+  - title: Twitter
+    url: https://twitter.com/betooliveira
+
+  - title: GitHub
+    url: https://github.com/betooliveirame
+
+  - title: YouTube
+    url: https://www.youtube.com/@BetoOliveiraCanal
+
+  - title: About.me
+    url: https://about.me/betooliveira
 
 tag_dir: tag
 tag_title_prefix: "Tag: "

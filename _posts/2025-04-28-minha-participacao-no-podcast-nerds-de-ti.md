@@ -13,7 +13,10 @@ tags:
     - profissionalismo
     - comunicacao
 
-coverImage: "post-9.webp"
+coverImage: "nerds-de-ti-editorial.png"
+editorial_tags:
+  - liderenca
+  - e-commerce
 ---
 
 Nesta semana, tive o prazer de participar do podcast Nerds de TI ao lado dos meus amigos [Sergio Taddeo](https://www.linkedin.com/in/sergiotaddeo/){:target="_blank"} e [Raul Sakay](https://www.linkedin.com/in/raul-sakai-2b0bb845/){:target="_blank"}. Conversamos sobre liderança no mundo da tecnologia, com foco especial na transição de profissionais técnicos para cargos de gestão — e todos os desafios que esse caminho envolve. Foi um bate-papo super interessante e descontraído!

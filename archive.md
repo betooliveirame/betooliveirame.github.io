@@ -1,18 +1,26 @@
 ---
 layout: default
-title: Archive
+title: Arquivo
+bodyClass: editorial-archive-page
 ---
 
-# Arquivo
-
-Todos os posts por mês e ano
-
-{% assign postsByYearMonth = site.posts | group_by_exp: "post", "post.date | date: '%B %Y'" %}
-{% for yearMonth in postsByYearMonth %}
-  <h2>{{ yearMonth.name }}</h2>
- <ul>
-    {% for post in yearMonth.items %}
-      <li><a class="link-light link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-100-hover" href="{{ post.url }}">{{ post.title }}</a></li>
+<div class="editorial-archive">
+  <header class="editorial-archive__intro">
+    <h1>Arquivo</h1>
+    <p>Todos os posts por mês e ano</p>
+  </header>
+  <div class="editorial-archive__months">
+    {% assign months = site.posts | group_by_exp: 'post', "post.date | date: '%Y-%m'" %}
+    {% for month in months %}
+      {% assign first_post = month.items | first %}
+      <section>
+        <h2>{% include locale-date.html date=first_post.date format="%B de %Y" lang="br" %}</h2>
+        <ul>
+          {% for post in month.items %}
+            <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      </section>
     {% endfor %}
-  </ul>
-{% endfor %}
+  </div>
+</div>

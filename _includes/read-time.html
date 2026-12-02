@@ -1,9 +1,3 @@
-<span class="reading-time" title="Estimated read time">
-  {% assign words = include.content | number_of_words %}
-  {% if words < 360 %}
-    1 minuto
-  {% else %}
-    {{ words | divided_by:180 }} minutos
-  {% endif %}
-</span>
-
+{%- assign words = include.post.content | number_of_words -%}
+{%- assign minutes = words | divided_by: 180 | at_least: 1 -%}
+{{- minutes }} min de leitura

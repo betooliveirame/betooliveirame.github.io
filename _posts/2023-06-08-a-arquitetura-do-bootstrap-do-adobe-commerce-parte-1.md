@@ -50,9 +50,10 @@ Como qualquer aplicação tradicional PHP, o processo começa aqui. Mais precisa
 
 Bom, vamos então analisar o arquivo index.php:
 
-![](https://betooliveira8.files.wordpress.com/2023/06/image-1.webp?w=1024)
-
-Versão simplificada do arquivo /pub/index.php
+<figure class="editorial-figure">
+  <img src="https://betooliveira8.files.wordpress.com/2023/06/image-1.webp?w=1024" alt="">
+  <figcaption>Versão simplificada do arquivo /pub/index.php</figcaption>
+</figure>
 
 De maneira simplificada temos o seguinte:
 
@@ -74,9 +75,10 @@ O `bootstrap.php` tambem se encarrega da inicialização do Autoloader do Compos
 
 Por último, mas não menos importante, o arquivo realiza algumas verificações de ambiente e versão para garantir que o ambiente atual suporte a execução do Adobe Commerce. Isso envolve a verificação da versão do PHP.
 
-![](https://betooliveira8.files.wordpress.com/2023/06/image-2.webp?w=1024)
-
-Versão simplificado do arquivo /app/bootstrap.php
+<figure class="editorial-figure">
+  <img src="https://betooliveira8.files.wordpress.com/2023/06/image-2.webp?w=1024" alt="">
+  <figcaption>Versão simplificado do arquivo /app/bootstrap.php</figcaption>
+</figure>
 /app/bootstrap.php 
 1. Na função [error\_reporting](https://www.php.net/manual/en/function.error-reporting.php) é feito a definição do nível de exibição de erros da aplicação. Por padrão o Adobe Commerce é configurado para mostrar todos os erros através da constante E\_ALL.
 2. A função `[stream_wrapper_unregister](https://www.php.net/manual/en/function.stream-wrapper-unregister.php)()` do PHP é usada para desregistrar (ou desativar) um manipulador de protocolo (wrapper) de fluxo (stream) registrado anteriormente. No caso, aqui ao desregistrar o manipulador 'phar' você está efetivamente desativando a capacidade de acessar arquivos Phar dentro da aplicação como se fossem sistemas de arquivos. Isso é feito por razões de segurança, se você quiser evitar que o código PHP acesse arquivos Phar dessa maneira.
@@ -102,9 +104,10 @@ No Adobe Commerce, isso é especialmente importante devido à grande quantidade 
 
 Fim do "parenteses" e voltando autoload.php:
 
-![](https://betooliveira8.files.wordpress.com/2023/06/image-3.webp?w=1024)
-
-Visão simplificada do arquivo /app/autoload.php
+<figure class="editorial-figure">
+  <img src="https://betooliveira8.files.wordpress.com/2023/06/image-3.webp?w=1024" alt="">
+  <figcaption>Visão simplificada do arquivo /app/autoload.php</figcaption>
+</figure>
 
 /`app/autoload.php` |
 1. Define algumas constantes importantes como a "BP" (acrônimo para BASE PATH), que armazena o path da pasta root da aplicação, e a VENDOR\_PATH que armazena o path do arquivo onde é definido o path da pasta vendor do composer, no caso, o `app/etc/vendor_path.php`.
@@ -115,9 +118,10 @@ Visão simplificada do arquivo /app/autoload.php
 
 Bom até aqui vimos a estrutura e o que acontece na camada de baixo nível da aplicação do Adobe Commerce através dos arquivo pub/index.php, app/bootstrap.php e app/autoload.php. Agora vamos começar a olhar como funciona a camada da aplicação. Para isso vamos voltar ao arquivo pub/index.php e veremos que nele temos o seguinte trecho de código:
 
-![](https://betooliveira8.files.wordpress.com/2023/06/image-4.webp?w=1024)
-
-Bootstrap Singleton, criação e execução da aplicação no arquivo index.php
+<figure class="editorial-figure">
+  <img src="https://betooliveira8.files.wordpress.com/2023/06/image-4.webp?w=1024" alt="">
+  <figcaption>Bootstrap Singleton, criação e execução da aplicação no arquivo index.php</figcaption>
+</figure>
 
 #### O método ```\\Magento\\Framework\\App\\Bootstrap::create```
 
@@ -131,9 +135,10 @@ Por exemplo, um objeto de inicialização de aplicação pode ser responsável p
 
 O padrão Singleton ajuda a evitar esses problemas, garantindo que apenas uma instância do objeto de inicialização seja criada (Magento\\Framework\\App\\Bootstrap). A instância Singleton é criada na primeira vez que o objeto é necessário, e a mesma instância é retornada em todas as chamadas subsequentes. Se quiser entender um pouco mais recomendo está leitura [aqui](https://refactoring.guru/pt-br/design-patterns/singleton).
 
-![](https://betooliveira8.files.wordpress.com/2023/06/image-5.webp?w=1024)
-
-Método create na classe Bootstrap
+<figure class="editorial-figure">
+  <img src="https://betooliveira8.files.wordpress.com/2023/06/image-5.webp?w=1024" alt="">
+  <figcaption>Método create na classe Bootstrap</figcaption>
+</figure>
 
 Vamos dar uma olhada nesse tal Singleton e entender sua estrutura. O método "create" já de cara chama o método `populateAutoloader`, que é encarregado de 'popular' a estrutura de autoload da aplicação durante a execução.
 
@@ -143,9 +148,10 @@ Bom, com essas duas instâncias em mãos, ele as entrega para a classe `Magento\
 
 Olha que interessante! Dá uma olhada no método `createFilesystemDriverPool` e vê o que poderia ser feito através do parâmetro `$initParams` no método `create`.
 
-![](https://betooliveira8.files.wordpress.com/2023/06/image-6.webp?w=1024)
-
-Método `createFilesystemDriverPool` na classe Bootstrap
+<figure class="editorial-figure">
+  <img src="https://betooliveira8.files.wordpress.com/2023/06/image-6.webp?w=1024" alt="">
+  <figcaption>Método <code>createFilesystemDriverPool</code> na classe Bootstrap</figcaption>
+</figure>
 
 Sacou?
 
@@ -157,9 +163,10 @@ Na prática, sempre que você precisa de uma instância de uma classe, em vez de
 
 Isto não apenas torna a criação de objetos mais simples e limpa, mas também torna o código muito mais testável e modular, pois você pode substituir as dependências por stubs ou mocks nos testes, ou até mesmo substituir uma dependência por uma implementação diferente em tempo de execução. Quem programou no magento 1 sabe como era escrever testes unitários nele. Se ainda tem alguém que coda no magento 1 fica a [dica](https://github.com/betooliveirame/codepcetion-magento) kkkk
 
-![](https://betooliveira8.files.wordpress.com/2023/06/image-7.webp?w=1024)
-
-Método createObjectManagerFactory na classe Bootstrap
+<figure class="editorial-figure">
+  <img src="https://betooliveira8.files.wordpress.com/2023/06/image-7.webp?w=1024" alt="">
+  <figcaption>Método createObjectManagerFactory na classe Bootstrap</figcaption>
+</figure>
 
 Observe que aqui ele chama novamente o método createFilesystemDirectoryList, já explicado anteriormente. Além disso ele também obtêm uma instancia da classe ```Magento\\Framework\\Filesystem\\DriverPool```. A classe ```Magento\Framework\Filesystem\DriverPool``` no Adobe Commerce é usada para gerenciar um conjunto de drivers de sistema de arquivos. Um driver de sistema de arquivos é uma classe que fornece métodos para interagir com um sistema de arquivos, como ler, escrever e excluir arquivos. Por padrão, o `DriverPool` inclui drivers para interagir com o sistema de arquivos local, bem como para interagir com sistemas de arquivos remotos via FTP ou HTTP. No entanto, você também pode adicionar seus próprios drivers personalizados ao `DriverPool` se precisar.
 

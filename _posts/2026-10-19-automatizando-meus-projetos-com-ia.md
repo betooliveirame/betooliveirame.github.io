@@ -14,12 +14,17 @@ tags:
   - desenvolvimento
   - tecnologia
 coverImage: "automatizando-meus-projetos-com-ia/capa-quadrada.webp"
+editorial_cover: "automatizando-meus-projetos-com-ia/capa-editorial.png"
+editorial_cover_alt: "Ilustração de uma mesa de desenvolvimento com agentes de IA, indicadores de uso e custos"
+editorial_tags:
+  - inteligencia-artificial
+  - desenvolvimento
 excerpt: "Um relato sobre automatizar projetos com OpenSpec, skills e agentes de IA: os avanços no desenvolvimento, os desafios de validação e as contas que aparecem pelo caminho."
 ---
 
-![Ilustração de uma mesa de desenvolvimento com agentes de IA, indicadores de uso e custos](../assets/images/automatizando-meus-projetos-com-ia/capa.webp){: .img-fluid}
+No meu último post, [“Código virou commodity. E agora?”]({{ '/profissionalismo/engenharia-de-software/2026/09/12/codigo-virou-commodity-e-agora.html' | relative_url }}), falei sobre o desafio de revisar tudo aquilo que os agentes de IA conseguem produzir. Desde então, tenho levado essa discussão para um experimento bastante prático nos meus projetos: já não reviso manualmente todos os Pull Requests.
 
-No meu último post, [“Código virou commodity. E agora?”](https://betooliveira.com/profissionalismo/engenharia-de-software/2026/09/12/codigo-virou-commodity-e-agora.html), falei sobre o desafio de revisar tudo aquilo que os agentes de IA conseguem produzir. Desde então, tenho levado essa discussão para um experimento bastante prático nos meus projetos: já não reviso manualmente todos os Pull Requests. Tenho tentado fazer com que a IA participe do processo inteiro, da análise da issue à implementação, passando pelos testes, pelas revisões e pelas correções até o merge.
+Tenho tentado fazer com que a IA participe do processo inteiro, da análise da issue à implementação, passando pelos testes, pelas revisões e pelas correções até o merge.
 
 Sim, isso inclui deixar que agentes revisem o código produzido por outros agentes ou por outras sessões. O próprio Robert C. Martin, o Uncle Bob, [relatou que sua estratégia passou a ser não ler o código escrito por seus agentes](https://x.com/unclebobmartin/status/2080257779395154409). Achei curioso ver essa discussão vindo de alguém tão associado à qualidade de código. No meu caso, continuo acompanhando decisões e problemas do projeto, mas a leitura manual de cada alteração deixou de ser uma etapa pela qual todos os PRs obrigatoriamente passam.
 
@@ -57,9 +62,10 @@ Após o desenvolvimento, entram testes, verificações locais, preparação do P
 
 A captura abaixo mostra um exemplo desse registro: o Pull Request referencia a issue, identifica a revisão da proposta OpenSpec utilizada e descreve as mudanças entregues. Isso ajuda a retomar o que foi feito e a relacionar a implementação com a decisão que orientou o trabalho.
 
-![Pull Request mergeado com referência à issue e à proposta OpenSpec](../assets/images/automatizando-meus-projetos-com-ia/pull-request-openspec.webp){: .img-fluid}
-
-*Um exemplo de entrega registrada: issue, proposta OpenSpec e alterações reunidas no mesmo PR.*
+<figure class="editorial-figure">
+  <img src="{{ '/assets/images/automatizando-meus-projetos-com-ia/pull-request-openspec.webp' | relative_url }}" alt="Pull Request mergeado com referência à issue e à proposta OpenSpec" width="1408" height="800" loading="lazy">
+  <figcaption>Um exemplo de entrega registrada: issue, proposta OpenSpec e alterações reunidas no mesmo PR.</figcaption>
+</figure>
 
 Esse é o comportamento definido pelas ferramentas, e sigo ajustando sua execução na prática. Meu objetivo é conseguir me afastar por algumas horas e voltar encontrando trabalho avançado, evidências do que foi verificado e dúvidas concretas. Ainda existem bloqueios, ajustes no ambiente e situações em que preciso intervir. A diferença é que venho tentando fazer essas intervenções melhorarem também o próximo ciclo.
 
@@ -69,9 +75,10 @@ Esse tipo de problema também tem custo. Se a descoberta acontece tarde, precisa
 
 O diagrama abaixo resume como essas peças se conectam. O OpenSpec continua sendo a base, enquanto as skills conduzem o planejamento, a implementação e a validação. O retorno para correções faz parte do fluxo, assim como a continuidade entre sessões e o registro das decisões.
 
-![Diagrama do my-ai-skills: planejamento, implementação e validação, com ciclo de correções e apoio do ai-memory](../assets/images/automatizando-meus-projetos-com-ia/fluxo-my-ai-skills.webp){: .img-fluid}
-
-*Do milestone ao merge: uma visão simplificada do processo que venho evoluindo.*
+<figure class="editorial-figure">
+  <img src="{{ '/assets/images/automatizando-meus-projetos-com-ia/fluxo-my-ai-skills.webp' | relative_url }}" alt="Diagrama do my-ai-skills: planejamento, implementação e validação, com ciclo de correções e apoio do ai-memory" width="3200" height="2740" loading="lazy">
+  <figcaption>Do milestone ao merge: uma visão simplificada do processo que venho evoluindo.</figcaption>
+</figure>
 
 ## Os testes começaram a ocupar boa parte do caminho
 
@@ -83,9 +90,10 @@ Tenho tentado melhorar isso pelas próprias skills. A ideia é orientar o agente
 
 Na imagem abaixo, o agente está trabalhando no projeto Magento e executando um teste integrado específico. É um recorte do tipo de atividade que tento deixar avançando sem depender da minha atenção contínua: implementar, verificar e reunir o resultado para o próximo passo.
 
-![Agente no terminal trabalhando no projeto Magento e executando um teste integrado específico](../assets/images/automatizando-meus-projetos-com-ia/agente-testes-integrados.webp){: .img-fluid}
-
-*O agente em execução: alterações no código, teste integrado e uma sessão de trabalho em andamento.*
+<figure class="editorial-figure editorial-figure--compact">
+  <img src="{{ '/assets/images/automatizando-meus-projetos-com-ia/agente-testes-integrados.webp' | relative_url }}" alt="Agente no terminal trabalhando no projeto Magento e executando um teste integrado específico" width="1872" height="981" loading="lazy">
+  <figcaption>O agente em execução: alterações no código, teste integrado e uma sessão de trabalho em andamento.</figcaption>
+</figure>
 
 Ainda estou trabalhando nessa melhoria. O que já percebi é que gerar testes rapidamente não significa conseguir validá-los rapidamente. E, quando a mesma ferramenta escreve implementação e testes, também preciso ter critérios de aceite claros para que os dois não reproduzam o mesmo entendimento equivocado. Uma suíte verde só é útil se estiver verificando comportamentos relevantes para a entrega.
 
@@ -93,11 +101,17 @@ Ainda estou trabalhando nessa melhoria. O que já percebi é que gerar testes ra
 
 Enquanto eu desenvolvia tudo manualmente, minha disponibilidade limitava naturalmente a quantidade de alterações que chegavam à pipeline. Com agentes avançando no trabalho, esse ritmo aumentou. Cada implementação pode gerar um PR, cada correção pode disparar outra execução e cada rodada de revisão pode exigir novos ajustes. A capacidade adicional de desenvolvimento também coloca mais trabalho na infraestrutura.
 
-No GitHub Free, a franquia de Actions para repositórios privados é de 2.000 minutos mensais. Outros planos oferecem franquias maiores; runners padrão em repositórios públicos têm condições diferentes. No meu caso, a imagem abaixo mostra uma franquia de 3.000 minutos completamente consumida, com 12 dias pela frente até a renovação.
+No GitHub Free, a franquia de Actions para repositórios privados é de 2.000 minutos mensais. Outros planos oferecem franquias maiores; runners padrão em repositórios públicos têm condições diferentes. No meu caso, o gráfico abaixo mostra uma franquia de 3.000 minutos completamente consumida, com 12 dias pela frente até a renovação.
 
-![Painel do GitHub Actions com 3.000 de 3.000 minutos consumidos e renovação em 12 dias](../assets/images/automatizando-meus-projetos-com-ia/consumo-github-actions.webp){: .img-fluid}
-
-*Franquia consumida. Ainda faltavam 12 dias para renovar.*
+<figure class="editorial-chart">
+  <figcaption>Consumo de minutos no GitHub Actions</figcaption>
+  <div class="editorial-chart__values">
+    <strong>3.000 de 3.000 min</strong>
+    <span>12 dias até a renovação</span>
+  </div>
+  <span class="editorial-chart__bar" aria-hidden="true"></span>
+  <a class="editorial-chart__source" href="{{ '/assets/images/automatizando-meus-projetos-com-ia/consumo-github-actions.webp' | relative_url }}">Fonte: painel de uso do GitHub Actions, registrado no artigo.</a>
+</figure>
 
 Para quem desenvolve sozinho e precisa controlar o orçamento dos projetos, isso começa a pesar. Instalação de dependências, configuração de PHP, preparação do banco, análise estática e testes continuam precisando acontecer. Quando a pipeline é executada várias vezes ao longo do desenvolvimento, esses custos se acumulam. Não precisa existir uma execução absurdamente demorada para a soma do mês incomodar.
 
@@ -144,4 +158,3 @@ Ainda estou ajustando tudo isso. Quero continuar aumentando a autonomia dos agen
 Eu esperava escrever menos código. Mas, como vocês podem ver, minha atenção acabou se voltando para outros pontos do fluxo de desenvolvimento automatizado que ainda estou tentando resolver.
 
 Conforme esse processo for evoluindo, vou trazendo as novidades e compartilhando os aprendizados com vocês.
-

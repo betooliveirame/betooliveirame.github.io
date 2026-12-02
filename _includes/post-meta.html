@@ -1,0 +1,10 @@
+{%- if include.show_author and include.post.author -%}
+  {{ include.post.author | escape }}<span class="editorial-separator" aria-hidden="true">·</span>
+{%- endif -%}
+<time datetime="{{ include.post.date | date_to_xmlschema }}">
+  {%- capture date_text -%}
+    {%- include locale-date.html date=include.post.date format="%-d %b. %Y" lang="br" -%}
+  {%- endcapture -%}
+  {{- date_text | strip | downcase -}}
+</time><span class="editorial-separator" aria-hidden="true">·</span>
+{%- include read-time.html post=include.post -%}

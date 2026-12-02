@@ -1,9 +1,16 @@
 ---
-layout: page 
+layout: default
 ---
-<h1 class="mb-4">Tag: {{ page.tag }}</h1>
-<div class="archive-list">
-    {% for post in site.tags[page.tag] %}
+{% assign tag_name = page.tag | replace: '-', ' ' | capitalize %}
+{% assign tag_name = site.data.tag_labels[page.tag] | default: tag_name %}
+<header class="editorial-tag-heading">
+  <p>Tag</p>
+  <h1 class="editorial-page-title">{{ tag_name | escape }}</h1>
+</header>
+<div class="editorial-feed editorial-tag-feed">
+  {% for post in site.tags[page.tag] %}
     {% include summary-post.html post=post %}
-    {% endfor %}
+  {% else %}
+    <p class="editorial-tag-feed__empty">Ainda não há artigos com esta tag.</p>
+  {% endfor %}
 </div>

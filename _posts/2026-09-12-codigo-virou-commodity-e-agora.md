@@ -17,6 +17,9 @@ tags:
   - produtividade
 
 coverImage: "62a81666-692a-4b18-9909-3060cddcfeab.png"
+editorial_tags:
+  - arquitetura-de-software
+  - qualidade-de-software
 ---
 
 Há alguns anos escrevi um texto chamado [**“Código não tem valor. A solução do problema sim!”**]({{ '/profissionalismo/2023/05/12/codigo-nao-tem-valor-a-solucao-do-problema-sim.html' | relative_url }}){:target="_blank" class="bg-tab" rel="noopener"}. Naquela época, ferramentas como ChatGPT e GitHub Copilot começavam a chamar atenção e já era possível perceber que alguma coisa importante estava mudando na nossa profissão. Eu dizia naquele texto que o código, por si só, estava caminhando para se tornar uma commodity.

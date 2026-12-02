@@ -5,13 +5,15 @@ function toggleButtonVisibility() {
   backToTopButton.style.display = (window.scrollY > 20) ? "block" : "none";
 }
 
-window.addEventListener("scroll", toggleButtonVisibility);
+if (backToTopButton) {
+  window.addEventListener("scroll", toggleButtonVisibility);
 
-backToTopButton.addEventListener("click", () => {
-  window.scrollTo({ top: 0, behavior: "smooth" }); // Smooth scrolling to the top
-});
+  backToTopButton.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
 
-toggleButtonVisibility();
+  toggleButtonVisibility();
+}
 
 // open tagged links in a background tab, keeping focus on the current tab
 document.querySelectorAll('.post-content a.bg-tab[target="_blank"]').forEach((link) => {

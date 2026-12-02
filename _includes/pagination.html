@@ -1,10 +1,15 @@
-<nav aria-label="Page navigation example">
-  <ul class="pagination justify-content-center">
-  <li class="page-item {% if paginator.previous_page %}disabled{% endif %}">
-    <a class="page-link link-light link-underline link-underline-opacity-0 link-underline-opacity-100-hover" href="{{ paginator.next_page_path | prepend: relative_url }}">&laquo; Anteriores</a>
-  </li>
-  <li class="page-item {% if paginator.next_page %}disabled{% endif %}">
-    <a class="page-link link-light" href="{{ paginator.previous_page_path | prepend: relative_url }}">Próximas &raquo;</a>
-  </li>
-  </ul>
-</nav>
+{% if paginator.total_pages > 1 %}
+  <nav class="editorial-pagination" aria-label="Paginação dos artigos">
+    {% if paginator.next_page %}
+      <a href="{{ paginator.next_page_path | relative_url }}" rel="next">« Anteriores</a>
+    {% else %}
+      <span aria-disabled="true">« Anteriores</span>
+    {% endif %}
+    <span aria-hidden="true">|</span>
+    {% if paginator.previous_page %}
+      <a href="{{ paginator.previous_page_path | relative_url }}" rel="prev">Próximas »</a>
+    {% else %}
+      <span aria-disabled="true">Próximas »</span>
+    {% endif %}
+  </nav>
+{% endif %}
