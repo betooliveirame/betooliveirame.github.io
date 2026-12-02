@@ -11,11 +11,14 @@ tags:
   - inteligencia-artificial
   - e-commerce
   - tecnologia
-  - mercados-digitais
+  - mercado-digital
 image: /assets/images/quando-a-ia-escolhe-onde-comprar/capa-quadrada.webp
 editorial_cover: "quando-a-ia-escolhe-onde-comprar/capa.webp"
 editorial_cover_alt: "Capa editorial: quando a IA escolhe onde comprar"
 excerpt: "Como os agentes de inteligência artificial podem transformar a jornada de compra, redistribuir o poder econômico e redefinir o papel do e-commerce."
+related_articles:
+  - automatizando-meus-projetos-com-ia
+  - minha-participacao-no-podcast-nerds-de-ti
 ---
 
 Nos últimos meses, percebi uma mudança no meu próprio comportamento. Quando preciso pesquisar alguma informação, comparar produtos ou encontrar determinado serviço, cada vez menos recorro diretamente ao Google. Simplesmente peço à inteligência artificial.
@@ -105,6 +108,8 @@ Do ponto de vista tecnológico, essa mudança também exige uma revisão de prio
 Nesse cenário, a qualidade dos dados do catálogo, a precisão das informações de estoque, a disponibilidade de preços atualizados e a confiabilidade das APIs passam a exercer uma influência ainda maior sobre a competitividade do negócio. Não basta disponibilizar produtos em uma página HTML. É necessário permitir que sistemas externos descubram esses produtos, compreendam seus atributos, consultem condições comerciais e, eventualmente, iniciem transações.
 
 A adoção de protocolos abertos pode facilitar esse processo, mas também será necessário estabelecer mecanismos de autenticação, autorização, segurança e controle comercial. Os e-commerces precisarão atender a dois públicos distintos: seres humanos e agentes de inteligência artificial. E esses públicos possuem necessidades bastante diferentes.
+
+Em [“Automatizando meus projetos com IA”]({% post_url 2026-10-19-automatizando-meus-projetos-com-ia %}), conto como venho usando agentes no desenvolvimento de um aplicativo com backend Magento Open Source. Ali eles atuam do lado de quem constrói o sistema; aqui, a mudança é o agente passar a representar quem compra.
 
 ## A intermediação não desaparece. Ela muda de mãos.
 

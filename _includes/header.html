@@ -1,7 +1,11 @@
 <header class="editorial-header">
   <div class="editorial-header__row">
     <div>
-      <a class="editorial-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      {% if page.layout == 'home' %}
+        <h1 class="editorial-title m-0"><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></h1>
+      {% else %}
+        <a class="editorial-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      {% endif %}
       <p class="editorial-description">{{ site.description | escape }}</p>
     </div>
     {% include nav.html %}
