@@ -5,7 +5,6 @@ title: "Minha participação no podcast Nerds de TI falando sobre liderança"
 date: "2025-04-28"
 categories: 
   - profissionalismo
-author: "Herbert de Oliveira"
 tags:
     - liderenca
     - e-commerce

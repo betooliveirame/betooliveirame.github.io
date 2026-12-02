@@ -5,7 +5,6 @@ title: "Hello World."
 date: "2023-01-07"
 categories: 
   - geral
-author: "Herbert de Oliveira"
 tags:
     - arquitetura-de-software
     - desenvolvimento

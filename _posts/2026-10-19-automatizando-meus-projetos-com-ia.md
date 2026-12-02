@@ -3,7 +3,6 @@ layout: post
 comments: true
 title: "Automatizando meus projetos com IA: avanços, limites e algumas contas"
 date: "2026-10-19 23:23:54 -0300"
-author: "Herbert de Oliveira"
 permalink: /automatizando-meus-projetos-com-ia/
 categories:
   - profissionalismo

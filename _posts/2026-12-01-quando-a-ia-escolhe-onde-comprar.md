@@ -3,7 +3,6 @@ layout: post
 comments: true
 title: "Quando a IA escolhe onde comprar, quem fica com o cliente?"
 date: "2026-12-01 20:00:00 -0300"
-author: "Herbert de Oliveira"
 permalink: /quando-a-ia-escolhe-onde-comprar/
 categories:
   - tecnologia

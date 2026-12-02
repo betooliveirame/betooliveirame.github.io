@@ -3,7 +3,6 @@ layout: post
 comments: true
 title: "Código virou commodity. E agora?"
 date: "2026-09-12"
-author: "Herbert de Oliveira"
 categories:
   - profissionalismo
   - engenharia-de-software
