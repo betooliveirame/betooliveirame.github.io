@@ -11,7 +11,7 @@
         {{ content }}
       </main>
       {% include footer.html %}
-      {% unless page.layout == 'home' %}
+      {% unless page.layout == 'home' or page.url == '/404.html' %}
         {% include back-to-top-buttom.html %}
       {% endunless %}
     </div>

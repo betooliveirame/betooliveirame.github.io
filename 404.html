@@ -3,25 +3,19 @@ permalink: /404.html
 layout: default
 title: Página não encontrada
 description: "A página solicitada não foi encontrada no blog de Beto Oliveira."
+bodyClass: editorial-error-page
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+<div class="editorial-error">
+  <div class="editorial-error__message">
+    <p class="editorial-error__code">ERRO 404</p>
+    <h1>{{ page.title | escape }}</h1>
+    <p>O endereço pode estar incorreto ou a página pode ter sido movida.</p>
+  </div>
+  <a class="editorial-error__home" href="{{ '/' | relative_url }}">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+      <path d="M13 8H3l4-4M3 8l4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+    Voltar ao início
+  </a>
 </div>
