@@ -3,11 +3,22 @@
 title: Herbert de Oliveira (Beto)
 email: betooliveirame@icloud.com
 description: Insights sobre Tecnologia, E-commerce e Mercados Digitais
+url: "https://betooliveira.com"
 baseurl: ""
+lang: pt-BR
 timezone: Etc/UTC
 twitter_username: betooliveirame
 github_username:  betoliveirame
 paginate: 5
+paginate_path: "/page:num/"
+seo_paginator_message: "Página %<current>s de %<total>s | "
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      image: /assets/images/beto-oliveira-icon.jpeg
 
 sass:
   sass_dir: _sass

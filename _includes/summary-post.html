@@ -1,4 +1,7 @@
-{% assign cover = include.post.editorial_cover | default: include.post.coverImage %}
+{% assign cover = include.post.image %}
+{% if include.post.editorial_cover %}
+  {% assign cover = include.post.editorial_cover | prepend: '/assets/images/' %}
+{% endif %}
 <article class="editorial-card{% if include.featured %} editorial-card--featured{% endif %}{% unless cover %} editorial-card--text-only{% endunless %}">
   <div class="editorial-card__copy">
     <div class="editorial-card__heading">
@@ -23,6 +26,6 @@
     {% endif %}
   </div>
   {% if cover %}
-    <img class="editorial-cover editorial-card__cover" src="{{ cover | prepend: '/assets/images/' | relative_url }}" alt="" width="480" height="270"{% unless include.featured %} loading="lazy"{% endunless %}>
+    <img class="editorial-cover editorial-card__cover" src="{{ cover | relative_url }}" alt="" width="480" height="270"{% unless include.featured %} loading="lazy"{% endunless %}>
   {% endif %}
 </article>

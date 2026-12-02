@@ -13,7 +13,8 @@ tags:
     - profissionalismo
     - comunicacao
 
-coverImage: "nerds-de-ti-editorial.png"
+image: /assets/images/nerds-de-ti-editorial.png
+description: "Minha conversa com Sergio Taddeo e Raul Sakay no podcast Nerds de TI sobre liderança e os desafios de liderar equipes de tecnologia."
 editorial_tags:
   - liderenca
   - e-commerce

@@ -9,7 +9,8 @@ tags:
     - mercado-digital
     - profissionalismo
     - comunicacao
-coverImage: "bender.jpg"
+image: /assets/images/bender.jpg
+description: "O que aprendi ao olhar além do código e levar em conta os interesses das pessoas, a comunicação e a política em projetos grandes."
 ---
 
 Nós, técnicos e analíticos, enxergamos o mundo de forma direta: preto ou branco. Para nós, não existe "meio cheio" ou "meio vazio" — o copo está cheio ou está vazio, ponto. Isso não tem a ver com inflexibilidade, mas com a nossa abordagem prática. Gostamos de simplificar as coisas, porque acreditamos que os problemas, na maioria das vezes, têm soluções objetivas e diretas. É um jeito de pensar que busca eficiência e clareza, sem complicações desnecessárias.

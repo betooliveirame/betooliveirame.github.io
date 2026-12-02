@@ -13,7 +13,7 @@ tags:
   - e-commerce
   - tecnologia
   - mercados-digitais
-coverImage: "quando-a-ia-escolhe-onde-comprar/capa-quadrada.webp"
+image: /assets/images/quando-a-ia-escolhe-onde-comprar/capa-quadrada.webp
 editorial_cover: "quando-a-ia-escolhe-onde-comprar/capa.webp"
 editorial_cover_alt: "Capa editorial: quando a IA escolhe onde comprar"
 excerpt: "Como os agentes de inteligência artificial podem transformar a jornada de compra, redistribuir o poder econômico e redefinir o papel do e-commerce."

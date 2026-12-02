@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Sobre
+description: "Sou Herbert de Oliveira, o Beto. Trabalho com arquitetura de software para e-commerce e uso este blog para compartilhar o que aprendo pelo caminho."
 bodyClass: editorial-about-page
 ---
 

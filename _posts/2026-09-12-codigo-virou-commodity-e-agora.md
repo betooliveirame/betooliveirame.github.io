@@ -16,7 +16,8 @@ tags:
   - automacao
   - produtividade
 
-coverImage: "62a81666-692a-4b18-9909-3060cddcfeab.png"
+image: /assets/images/62a81666-692a-4b18-9909-3060cddcfeab.png
+description: "Se a IA escreve em minutos o código que antes levava dias, o desafio passa a ser revisar, validar e decidir o que vale a pena colocar em produção."
 editorial_tags:
   - arquitetura-de-software
   - qualidade-de-software

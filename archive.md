@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Arquivo
+description: "Todos os posts do blog de Beto Oliveira, organizados por mês e ano, de arquitetura de software e e-commerce aos experimentos com IA."
 bodyClass: editorial-archive-page
 ---
 

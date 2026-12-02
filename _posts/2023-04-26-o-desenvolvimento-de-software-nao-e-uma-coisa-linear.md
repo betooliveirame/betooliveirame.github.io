@@ -13,7 +13,8 @@ tags:
     - padroes-de-qualidade
     - tecnologia
 
-coverImage: "code.webp"
+image: /assets/images/code.webp
+description: "O que a história da computação e das metodologias ágeis ensina sobre por que desenvolver software nunca foi um processo linear."
 ---
 
 O desenvolvimento de software é algo antigo, mesmo antes de T[uring](https://pt.wikipedia.org/wiki/Alan_Turing) tivemos muitos outros. Podemos descer até [Babage](https://pt.wikipedia.org/wiki/M%C3%A1quina_anal%C3%ADtica) se for o caso, mas desde sempre sabemos que: "D**esenvolver software não é fácil**!".
