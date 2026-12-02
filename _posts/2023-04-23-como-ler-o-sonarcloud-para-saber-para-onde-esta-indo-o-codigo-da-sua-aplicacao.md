@@ -14,9 +14,10 @@ tags:
 coverImage: "sonarcloud-1.webp"
 ---
 
-![](https://betooliveira8.files.wordpress.com/2023/04/image-2.png?w=1024)
-
-[https://ifunny.co/tags/sonarcloud](https://ifunny.co/tags/sonarcloud)
+<figure class="editorial-figure">
+  <img src="https://betooliveira8.files.wordpress.com/2023/04/image-2.png?w=1024" alt="">
+  <figcaption><a href="https://ifunny.co/tags/sonarcloud">https://ifunny.co/tags/sonarcloud</a></figcaption>
+</figure>
 
 A análise de qualidade do código-fonte é um processo que como o próprio nome diz, avalia a qualidade do código escrito pelos desenvolvedores com base em critérios como legibilidade, manutenibilidade, eficiência, escalabilidade e segurança. A análise é realizada usando ferramentas de análise estática de código que podem detectar possíveis vulnerabilidades de segurança, erros de sintaxe, problemas de desempenho, código mal formatado, duplicação de código e outras violações de boas práticas de codificação.
 

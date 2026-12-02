@@ -26,9 +26,10 @@ Este post, assim como o primeiro será altamente técnico e voltado para aqueles
 
 Voltando ao pub/index.php.....
 
-![](/assets/images/image-8.webp){:class="img-fluid"}
-
-Estrutura básica do index.php
+<figure class="editorial-figure">
+  <img src="{{ '/assets/images/image-8.webp' | relative_url }}" alt="">
+  <figcaption>Estrutura básica do index.php</figcaption>
+</figure>
 
 Como podemos ver na figura a cima, paramos no ponto onde temos uma instancia da classe Bootstrap. Aqui, ```$bootstrap``` é uma instância da classe ```Magento\Framework\App\Bootstrap```. E como vimos no artigo anterior elá é a primeira a ser carregada quando você inicia o Adobe Commerce. Ela é responsável por preparar o ambiente da aplicação, incluindo o manuseio de erros, definição de constantes globais e inicialização de componentes de nível superior.
 
@@ -82,9 +83,10 @@ Quer ir além? Dá uma olhada nos arquivos bin/magento e ```vendor/magento/frame
 
 Que tal agora explorarmos o método 'createApplication' da classe Bootstrap? Como veremos, os acontecimentos que se desdobram dentro deste método são realmente bem simples, mas estrategicamente fundamentais para a execução da aplicação..
 
-![](/assets/images/image-9.webp){:class="img-fluid"}
-
-Função ```createApplication``` da classe Bootstrap
+<figure class="editorial-figure">
+  <img src="{{ '/assets/images/image-9.webp' | relative_url }}" alt="">
+  <figcaption>Função <code>createApplication</code> da classe Bootstrap</figcaption>
+</figure>
 
 O método ```createApplication``` usa o ```ObjectManager``` (Lembra dos métodos "create" e "createObjectManagerFactory", explicados no 1 post?) para criar uma instância da classe de aplicação que foi passada como parâmetro. Essa classe de aplicação é o tipo real de aplicação que será executada. Pode ser uma aplicação HTTP para processar solicitações web, uma aplicação de console para processar comandos de console ou qualquer uma das classes já exploradas acima. Veja que você pode criar uma classe de aplicação customizada, para isso basta que ela implemente a interface Magento\\Framework\\AppInterface. E adaptando o Adobe Commerce para um outro contexto de acordo com a necessidade do seu projeto.
 
@@ -98,9 +100,10 @@ O método ```run()``` do Adobe Commerce é o motor que coloca a aplicação para
 
 O método ```initErrorHandler()``` é crucial para a forma como o sistema lida com erros e exceções.
 
-![](/assets/images/image-10.webp){:class="img-fluid"}
-
-Função ```initErrorHandler``` da classe Boostrap
+<figure class="editorial-figure">
+  <img src="{{ '/assets/images/image-10.webp' | relative_url }}" alt="">
+  <figcaption>Função <code>initErrorHandler</code> da classe Boostrap</figcaption>
+</figure>
 
 Este método é responsável por configurar o manipulador de erros PHP global para a aplicação Magento. O PHP permite que os desenvolvedores definam uma função personalizada para lidar com erros não capturados usando a função ```[set_error_handler](https://www.php.net/manual/en/function.set-error-handler.php)()```.
 
@@ -114,9 +117,10 @@ Isso proporciona uma grande flexibilidade e poder na detecção e na manipulaç�
 
 Já o método ```assertMaintenance()``` da classe é usado para verificar se o sistema está em modo de manutenção.
 
-![](/assets/images/image-11.webp){:class="img-fluid"}
-
-Função ```assertMaintenance``` da classe Bootstrap
+<figure class="editorial-figure">
+  <img src="{{ '/assets/images/image-11.webp' | relative_url }}" alt="">
+  <figcaption>Função <code>assertMaintenance</code> da classe Bootstrap</figcaption>
+</figure>
 
 Quando o Adobe Commerce está em modo de manutenção, os visitantes do site veem uma mensagem informando que o site está temporariamente indisponível. Isso geralmente ocorre quando há atualizações ou alterações sendo feitas no site que não devem ser exibidas ao público.
 

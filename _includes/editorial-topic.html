@@ -1,0 +1,11 @@
+{%- assign topic_label = site.data.tag_labels[include.topic] -%}
+{%- unless topic_label -%}
+  {%- assign topic_label = include.topic | replace: '-', ' ' | capitalize -%}
+{%- endunless -%}
+{%- assign tag_path = include.topic | append: '.html' | prepend: '/tag/' -%}
+{%- assign tag_page = site.pages | where: 'url', tag_path | first -%}
+{%- if tag_page -%}
+  <a href="{{ tag_page.url | relative_url }}">{{ topic_label | escape }}</a>
+{%- else -%}
+  <span>{{ topic_label | escape }}</span>
+{%- endif -%}
