@@ -3,7 +3,6 @@ layout: post
 comments: true
 title: "O que aprendi com o livro Craftsmanship Limpo."
 date: "2023-05-01"
-author: "Herbert de Oliveira"
 categories: 
   - livros
 
@@ -17,7 +16,11 @@ tags:
     - mercado-digital
     - padroes-de-qualidade
     - tecnologia
-coverImage: "craftmanship.webp"
+image: /assets/images/craftmanship.webp
+description: "O que tirei da leitura de Craftsmanship Limpo, de Robert C. Martin, sobre TDD, refatoração, padrões de trabalho e ética na programação."
+related_articles:
+  - o-desenvolvimento-de-software-nao-e-uma-coisa-linear
+  - codigo-nao-tem-valor-a-solucao-do-problema-sim
 ---
 
 Craftsmanship limpo é um daqueles livros inspiradores e não poderia ser diferente afinal o mesmo vem do Robert C. Martin, uma lenda e inspiração na área de desenvolvimento de software em geral. Este é com certeza um livro divisor de águas, assim como foi "clean code" na minha vida. Sempre digo para meus colegas que a carreira de um programador se divide em duas partes: antes e depois de ler "clean code". O mesmo posso dizer sobre "Craftsmanship Limpo". Este livro se destaca principalmente pelo fato de reforçar as características profissionais da nossa área.
@@ -38,7 +41,7 @@ O design simples também é algo que sempre precisamos buscar, ele nos garante q
 
 Desenvolver software do mundo real dificilmente é algo feito por uma unica pessoa. Pode até haver uma primeira versão que seja feita por um programador na garagem dele, mas dificilmente este código será mantido apenas por ele, caso o software venha a ganhar escala. E é isso! Desenvolver software é algo colaborativo, fazemos isso quando, programamos em pair programaing, brainstorms ou code reviews. Vejo estes processos como uma ótima maneira de compartilhar conhecimento. O code review por exemplo, não tem apenas o objetivo de se validar o código, mas também para compartilhar conhecimento. Faça com que os desenvolvedores menos experientes sempre façam code review do que se está desenvolvendo. Eles não precisam fazer o merge, mas participar das discussões é essencial para garantir o aprendizado deles.
 
-Em "as disciplinas" no meu caso fica o aprendizado e reforço do quanto estes processos são importantes no nosso dia a dia. Afinal, sabemos que [desenvolver software não é uma coisa linear](https://betooliveira.com/2023/04/25/o-desenvolvimento-de-software-nao-e-uma-coisa-linear/) e que exatamente por isso precisamos estabelecer boas práticas que tornem nosso trabalho menos complicado e mais assertivo. Sempre fui tido com o "chato" que quer tudo perfeito kkkk. Meus colegas de trabalho sempre sofreram comigo neste quesito e venho tentando melhorar a cada dia, mas ao mesmo tempo sem abrir mão dos princípios que acredito. E neste ponto craftsmanship limpo me ajuda a reforçar e entender que estes processos são essenciais no dia a dia de um programador profissional de verdade.
+Em "as disciplinas" no meu caso fica o aprendizado e reforço do quanto estes processos são importantes no nosso dia a dia. Afinal, sabemos que [desenvolver software não é uma coisa linear]({% post_url 2023-04-26-o-desenvolvimento-de-software-nao-e-uma-coisa-linear %}) e que exatamente por isso precisamos estabelecer boas práticas que tornem nosso trabalho menos complicado e mais assertivo. Sempre fui tido com o "chato" que quer tudo perfeito kkkk. Meus colegas de trabalho sempre sofreram comigo neste quesito e venho tentando melhorar a cada dia, mas ao mesmo tempo sem abrir mão dos princípios que acredito. E neste ponto craftsmanship limpo me ajuda a reforçar e entender que estes processos são essenciais no dia a dia de um programador profissional de verdade.
 
 ## Os padrões
 

@@ -5,7 +5,6 @@ title: "Hello World."
 date: "2023-01-07"
 categories: 
   - geral
-author: "Herbert de Oliveira"
 tags:
     - arquitetura-de-software
     - desenvolvimento
@@ -15,7 +14,11 @@ tags:
     - profissionalismo
     - comunicacao
 
-coverImage: "maxresdefault.webp"
+image: /assets/images/maxresdefault.webp
+description: "Por que resolvi começar um blog para escrever sobre programação, e-commerce e o que aprendo no dia a dia como engenheiro de software."
+related_articles:
+  - o-desenvolvimento-de-software-nao-e-uma-coisa-linear
+  - minha-participacao-no-podcast-nerds-de-ti
 ---
 
 Olá este é um local onde pretendo começar uma jornada de conversar (escrevendo claro) sobre um assunto que gosto muito e sempre guiou a minha vida, que é a área de programação.

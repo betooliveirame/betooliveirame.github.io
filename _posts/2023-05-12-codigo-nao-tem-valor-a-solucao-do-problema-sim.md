@@ -3,7 +3,6 @@ layout: post
 comments: true
 title: "Código não tem valor. A solução do problema sim!"
 date: "2023-05-12"
-author: "Herbert de Oliveira"
 categories: 
   - profissionalismo
 
@@ -14,7 +13,11 @@ tags:
     - profissionalismo
     - tecnologia
     - padroes-de-qualidade
-coverImage: "captura-de-tela-de-2023-05-11-23-26-19.webp"
+image: /assets/images/captura-de-tela-de-2023-05-11-23-26-19.webp
+description: "Com IA e ferramentas de low-code, escrever código fica mais fácil. O que continua valendo é entender o problema e saber resolvê-lo."
+related_articles:
+  - codigo-virou-commodity-e-agora
+  - automatizando-meus-projetos-com-ia
 ---
 
 Quando começamos a programar e aprendemos as primeiras estruturas lógicas de uma linguagem de programação, ficamos maravilhados com o poder que adquirimos, e isso nos faz sentir que somos verdadeiros alquimistas em busca da pedra filosofal. Até que descobrimos que nem tudo o que reluz é ouro.
@@ -44,3 +47,5 @@ Neste sentido, como profissionais que somos, não podemos negar a realidade. As 
 Então, nesse ponto, nada ainda substitui o velho cérebro humano. E no dia em que isso acontecer… aí é skynet e o mundo acaba…
 
 Você está preparado?
+
+Voltei a essa pergunta em [“Código virou commodity. E agora?”]({% post_url 2026-09-12-codigo-virou-commodity-e-agora %}), quando gerar código com IA já fazia parte do meu dia a dia e o gargalo tinha passado da escrita para a validação.

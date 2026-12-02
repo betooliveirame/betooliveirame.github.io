@@ -1,8 +1,45 @@
-{% if site.related_posts != empty %}
+{% assign related_posts = '' | split: '' %}
+{% for slug in page.related_articles %}
+  {% assign related = site.posts | where: 'slug', slug | first %}
+  {% if related and related.url != page.url %}
+    {% assign related_posts = related_posts | push: related %}
+  {% endif %}
+{% endfor %}
+{% if related_posts.size == 0 and page.tags.size > 0 %}
+  {% assign candidates = site.posts | where_exp: 'post', 'post.url != page.url' %}
+  {% assign tags = page.tags | uniq %}
+  {% assign scores = '' | split: '' %}
+  {% for candidate in candidates %}
+    {% assign score = 0 %}
+    {% for tag in tags %}
+      {% if candidate.tags contains tag %}
+        {% assign score = score | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+    {% assign scores = scores | push: score %}
+  {% endfor %}
+
+  {% comment %}Candidates stay in publication order (newest first) to break ties.{% endcomment %}
+  {% assign ranked_scores = scores | uniq | sort | reverse %}
+  {% for score in ranked_scores %}
+    {% if score == 0 or related_posts.size == 3 %}
+      {% break %}
+    {% endif %}
+    {% for candidate in candidates %}
+      {% if scores[forloop.index0] == score %}
+        {% assign related_posts = related_posts | push: candidate %}
+        {% if related_posts.size == 3 %}
+          {% break %}
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+{% endif %}
+{% if related_posts.size > 0 %}
 <aside class="related row gy-4 mt-3">
   <h3>Posts relacionados</h3>
   <ul class="related-posts list-unstyled">
-    {% for post in site.related_posts limit:3 %}
+    {% for post in related_posts limit:3 %}
       <li>
         {% include summary-post.html post=post %}
       </li>

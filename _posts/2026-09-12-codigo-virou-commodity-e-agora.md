@@ -3,7 +3,6 @@ layout: post
 comments: true
 title: "Código virou commodity. E agora?"
 date: "2026-09-12"
-author: "Herbert de Oliveira"
 categories:
   - profissionalismo
   - engenharia-de-software
@@ -16,7 +15,12 @@ tags:
   - automacao
   - produtividade
 
-coverImage: "62a81666-692a-4b18-9909-3060cddcfeab.png"
+image: /assets/images/codigo-virou-commodity-capa.webp
+card_image: /assets/images/codigo-virou-commodity-cartao.webp
+description: "Se a IA escreve em minutos o código que antes levava dias, o desafio passa a ser revisar, validar e decidir o que vale a pena colocar em produção."
+related_articles:
+  - automatizando-meus-projetos-com-ia
+  - codigo-nao-tem-valor-a-solucao-do-problema-sim
 editorial_tags:
   - arquitetura-de-software
   - qualidade-de-software
@@ -155,3 +159,5 @@ A questão não é mais apenas:
 Talvez a pergunta daqui para frente seja:
 
 **Você sabe garantir que aquilo que está sendo programado deveria existir e está correto?**
+
+Depois deste texto, levei essa pergunta para a prática: em [“Automatizando meus projetos com IA”]({% post_url 2026-10-19-automatizando-meus-projetos-com-ia %}), conto o que aconteceu com os testes, as revisões e os custos quando passei a delegar mais etapas aos agentes.

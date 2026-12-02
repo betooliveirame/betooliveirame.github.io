@@ -3,7 +3,6 @@ layout: post
 comments: true
 title: "Automatizando meus projetos com IA: avanços, limites e algumas contas"
 date: "2026-10-19 23:23:54 -0300"
-author: "Herbert de Oliveira"
 permalink: /automatizando-meus-projetos-com-ia/
 categories:
   - profissionalismo
@@ -13,13 +12,18 @@ tags:
   - arquitetura-de-software
   - desenvolvimento
   - tecnologia
-coverImage: "automatizando-meus-projetos-com-ia/capa-quadrada.webp"
-editorial_cover: "automatizando-meus-projetos-com-ia/capa-editorial.png"
+image: /assets/images/automatizando-meus-projetos-com-ia/capa-quadrada.webp
+editorial_cover: "automatizando-meus-projetos-com-ia/capa-editorial.webp"
+card_image: /assets/images/automatizando-meus-projetos-com-ia/capa-cartao.webp
 editorial_cover_alt: "Ilustração de uma mesa de desenvolvimento com agentes de IA, indicadores de uso e custos"
 editorial_tags:
   - inteligencia-artificial
   - desenvolvimento
 excerpt: "Um relato sobre automatizar projetos com OpenSpec, skills e agentes de IA: os avanços no desenvolvimento, os desafios de validação e as contas que aparecem pelo caminho."
+related_articles:
+  - codigo-virou-commodity-e-agora
+  - quando-a-ia-escolhe-onde-comprar
+  - codigo-nao-tem-valor-a-solucao-do-problema-sim
 ---
 
 No meu último post, [“Código virou commodity. E agora?”]({{ '/profissionalismo/engenharia-de-software/2026/09/12/codigo-virou-commodity-e-agora.html' | relative_url }}), falei sobre o desafio de revisar tudo aquilo que os agentes de IA conseguem produzir. Desde então, tenho levado essa discussão para um experimento bastante prático nos meus projetos: já não reviso manualmente todos os Pull Requests.
