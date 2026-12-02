@@ -38,7 +38,7 @@ Essa posição permitiu à empresa construir um gigantesco negócio de publicida
 
 Mas o que acontece quando o consumidor deixa de pesquisar diretamente no Google e passa a delegar essa tarefa à inteligência artificial? O Google não necessariamente deixa de participar do processo. Ele pode continuar sendo uma das fontes consultadas pelos agentes, mas existe uma diferença fundamental: pode continuar fornecendo a informação sem necessariamente controlar a interface pela qual ela chega ao consumidor.
 
-Um agente de inteligência artificial pode consultar diferentes fontes, filtrar resultados, ignorar anúncios e apresentar ao usuário apenas aquilo que considera relevante. A atenção do consumidor, que durante anos foi monetizada pelos mecanismos de busca, começa a migrar para uma nova interface.
+Um agente de inteligência artificial pode consultar diferentes fontes, filtrar resultados e apresentar ao usuário uma seleção de alternativas. Isso não significa que a publicidade desapareça: a própria interface conversacional pode desenvolver mecanismos publicitários, separados das recomendações orgânicas. O ponto econômico é quem controla esse novo espaço de atenção. A atenção do consumidor, que durante anos foi monetizada pelos mecanismos de busca, começa a migrar para uma nova interface.
 
 ## O movimento estratégico da Cloudflare
 
@@ -83,6 +83,18 @@ Iniciativas como o Universal Commerce Protocol (UCP), desenvolvido pelo Google e
 
 Em um primeiro momento, acredito que um modelo híbrido possa ganhar bastante espaço. A inteligência artificial assume a pesquisa, a comparação e a composição do carrinho, enquanto o consumidor finaliza a compra no ambiente do próprio comerciante. Esse modelo preserva parte da infraestrutura comercial existente e reduz a necessidade de transferir imediatamente toda a responsabilidade transacional para os agentes. Mas não devemos confundir a manutenção do checkout com a manutenção do relacionamento com o cliente. São coisas completamente diferentes.
 
+## O mercado já começou a responder
+
+Há uma diferença entre utilizar inteligência artificial para melhorar a operação de uma loja e permitir que um agente externo represente o comprador. A primeira iniciativa pode aumentar a produtividade sem alterar a distribuição de poder entre as empresas. A segunda modifica a própria fronteira do sistema comercial.
+
+A [Shopify](https://help.shopify.com/pt-BR/manual/online-sales-channels/agentic-storefronts) trata assistentes como canais de distribuição. A [Amazon](https://www.aboutamazon.com/news/retail/amazon-shop-direct-external-stores), com o Shop Direct, explora a descoberta de produtos fora do próprio marketplace. O [Google](https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/) investe em padrões de comércio agêntico. A [OpenAI](https://openai.com/index/powering-product-discovery-in-chatgpt/) procura melhorar a descoberta de produtos na interface conversacional.
+
+Essas iniciativas não são equivalentes. A Shopify pode ampliar o mercado de seus clientes sem precisar ser a interface final do consumidor. A Amazon, ao contrário, tem motivos para preservar o acesso direto à demanda. O Google possui uma infraestrutura de busca e publicidade que pode ser integrada à nova jornada. A OpenAI pode exercer influência sobre a escolha mesmo quando a transação termina no site de outra empresa.
+
+No Brasil, o paralelo mais útil é com a dependência de marketplaces e canais conversacionais. Uma empresa que vende por WhatsApp pode reduzir a importância de seu storefront sem eliminar a necessidade de uma infraestrutura comercial. Entretanto, existe uma diferença entre um assistente que trabalha para uma loja e um assistente contratado pelo consumidor para comparar várias lojas.
+
+O caso Walmart merece atenção justamente porque contraria uma interpretação linear da mudança. Em março de 2026, a [Wired relatou uma revisão da estratégia de compras entre Walmart e OpenAI](https://www.wired.com/story/ai-lab-walmart-openai-shaking-up-agentic-shopping-deal/). A existência de uma integração técnica não assegura conversão, adoção ou preferência do consumidor. Precisamos distinguir capacidade de execução, comportamento observado e expectativa empresarial.
+
 ## Afinal, de quem é o cliente?
 
 Imagine um consumidor que, durante anos, comprou produtos em uma determinada loja virtual. Ele conhece a marca, confia no atendimento e possui um histórico de compras naquele estabelecimento. Agora imagine que esse mesmo consumidor passe a delegar suas decisões de compra a um agente de inteligência artificial. A cada nova necessidade, o agente consulta diferentes fornecedores e recomenda aquele que apresenta as melhores condições, considerando as preferências do usuário.
@@ -117,6 +129,16 @@ Existe uma tendência de interpretar a inteligência artificial como uma tecnolo
 
 Isso abre espaço para novos modelos de negócio, novas formas de publicidade, comissões comerciais e mecanismos de monetização. A questão é saber quem terá poder para estabelecer essas regras e quais alternativas estarão disponíveis aos comerciantes. Protocolos abertos e mecanismos descentralizados de descoberta podem contribuir para um ambiente mais competitivo, mas também é perfeitamente possível que a concentração de usuários em poucas plataformas de inteligência artificial produza novas relações de dependência econômica.
 
+## O que devemos acompanhar daqui em diante?
+
+Mais do que acompanhar anúncios de novos assistentes, interessa observar indicadores que permitam testar a hipótese deste artigo. Qual parcela das compras começa em agentes externos? Quantas dessas jornadas efetivamente resultam em pedidos? O custo de aquisição cai ou apenas migra para outro intermediário? O comerciante mantém acesso autorizado ao histórico necessário para atender seu cliente? E qual parcela da margem permanece com quem sustenta estoque, logística e pós-venda?
+
+O tráfego referido por IA, embora interessante, não equivale ao volume de transações autônomas. Uma visita pode resultar de uma pesquisa informacional; um pedido atribuído a uma IA pode ter sido confirmado manualmente. Também existe um viés de seleção: quem chega a uma loja depois de pesquisar com um assistente pode já ter uma intenção de compra mais definida.
+
+Na engenharia, deveríamos medir a cobertura de atributos essenciais do catálogo, a divergência de estoque entre canais, a latência das consultas comerciais e a taxa de falhas na criação de pedidos. Se os agentes efetivamente se tornarem um canal relevante, esses indicadores poderão explicar parte da competitividade que antes atribuíamos exclusivamente à experiência visual.
+
+Uma infraestrutura preparada para agentes também precisa ser capaz de recusar ações. Um preço expirado, uma autorização insuficiente ou uma condição comercial incompatível não podem ser contornados por uma interpretação criativa do modelo. Essa é uma fronteira entre a inteligência probabilística e a execução determinística que merece uma discussão própria.
+
 ## Considerações finais
 
 Não acredito que os sites de e-commerce desaparecerão. Assim como os mecanismos de busca não necessariamente deixarão de existir, as lojas virtuais continuarão desempenhando funções fundamentais na economia digital. O que pode mudar substancialmente é a posição que ocupam na jornada do consumidor.
@@ -126,3 +148,5 @@ Estamos passando de uma internet na qual as pessoas pesquisam, navegam e executa
 E isso nos leva novamente à pergunta inicial: **quando a inteligência artificial escolhe onde comprar, o comerciante continua sendo dono do relacionamento com o cliente ou se torna apenas um fornecedor dentro de uma cadeia comercial controlada por terceiros?**
 
 A resposta a essa pergunta pode definir uma parte importante do futuro do comércio eletrônico.
+
+Esta é a primeira parte de uma série sobre comércio agêntico. Nas próximas, pretendo discutir a disputa entre plataformas, os protocolos e a arquitetura necessários para atender agentes e, finalmente, as consequências para quem desenvolve esses sistemas.
