@@ -15,7 +15,8 @@ tags:
   - automacao
   - produtividade
 
-image: /assets/images/62a81666-692a-4b18-9909-3060cddcfeab.png
+image: /assets/images/codigo-virou-commodity-capa.webp
+card_image: /assets/images/codigo-virou-commodity-cartao.webp
 description: "Se a IA escreve em minutos o código que antes levava dias, o desafio passa a ser revisar, validar e decidir o que vale a pena colocar em produção."
 related_articles:
   - automatizando-meus-projetos-com-ia

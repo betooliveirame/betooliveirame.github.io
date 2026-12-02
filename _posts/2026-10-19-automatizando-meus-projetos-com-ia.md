@@ -13,7 +13,8 @@ tags:
   - desenvolvimento
   - tecnologia
 image: /assets/images/automatizando-meus-projetos-com-ia/capa-quadrada.webp
-editorial_cover: "automatizando-meus-projetos-com-ia/capa-editorial.png"
+editorial_cover: "automatizando-meus-projetos-com-ia/capa-editorial.webp"
+card_image: /assets/images/automatizando-meus-projetos-com-ia/capa-cartao.webp
 editorial_cover_alt: "Ilustração de uma mesa de desenvolvimento com agentes de IA, indicadores de uso e custos"
 editorial_tags:
   - inteligencia-artificial

@@ -2,6 +2,9 @@
 {% if include.post.editorial_cover %}
   {% assign cover = include.post.editorial_cover | prepend: '/assets/images/' %}
 {% endif %}
+{% unless include.featured %}
+  {% assign cover = include.post.card_image | default: cover %}
+{% endunless %}
 <article class="editorial-card{% if include.featured %} editorial-card--featured{% endif %}{% unless cover %} editorial-card--text-only{% endunless %}">
   <div class="editorial-card__copy">
     <div class="editorial-card__heading">

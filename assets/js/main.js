@@ -23,3 +23,15 @@ document.querySelectorAll('.post-content a.bg-tab[target="_blank"]').forEach((li
     window.focus();
   });
 });
+
+document.querySelectorAll("[data-video-embed]").forEach((video) => {
+  const playButton = video.querySelector("button");
+  const playerTemplate = video.querySelector("template");
+
+  playButton.hidden = false;
+  playButton.addEventListener("click", () => {
+    const player = playerTemplate.content.firstElementChild.cloneNode(true);
+    playButton.replaceWith(player);
+    player.focus();
+  }, { once: true });
+});
