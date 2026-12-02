@@ -258,14 +258,12 @@
   display: grid;
   gap: 16px;
   color: var(--editorial-muted);
-  font-size: 16px;
-  line-height: 26px;
 
   p {
     margin: 0;
   }
 
-  .editorial-page-title {
+  .editorial-article__title {
     color: var(--editorial-text);
   }
 }
@@ -464,9 +462,13 @@
   line-height: 31px;
 }
 
+.editorial-about,
 .post-content {
   font-size: 20px;
   line-height: 32px;
+}
+
+.post-content {
   overflow-wrap: anywhere;
 
   > p,
@@ -763,10 +765,13 @@
     line-height: 28px;
   }
 
+  .editorial-about,
   .post-content {
     font-size: 17px;
     line-height: 28px;
+  }
 
+  .post-content {
     h2 {
       font-size: 25px;
       line-height: 31px;
