@@ -2,6 +2,8 @@
 
 title: Herbert de Oliveira (Beto)
 email: betooliveirame@icloud.com
+author:
+  name: Herbert de Oliveira
 description: Insights sobre Tecnologia, E-commerce e Mercados Digitais
 url: "https://betooliveira.com"
 baseurl: ""
@@ -29,6 +31,7 @@ plugins:
   - jekyll-gist
   - jekyll-paginate
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 exclude:
   - .sass-cache/
