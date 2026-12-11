@@ -6,7 +6,22 @@
   const words = article.textContent.trim().split(/\s+/).filter(Boolean).length;
   const expectedSeconds = Math.max(10, words / 220 * 60);
   const milestones = new Set();
+  const headings = Array.from(article.querySelectorAll("h2[id]"));
+  const sectionMs = new Map();
+  const sectionReported = new Map();
+  const coverage = [];
   let activeMs = 0;
+  function recordCoverage(start, end) {
+    coverage.push([start, end]);
+    coverage.sort((a, b) => a[0] - b[0]);
+    for (let i = 1; i < coverage.length;) {
+      if (coverage[i][0] <= coverage[i - 1][1]) {
+        coverage[i - 1][1] = Math.max(coverage[i - 1][1], coverage[i][1]);
+        coverage.splice(i, 1);
+      } else i++;
+    }
+    return coverage.reduce((sum, range) => sum + range[1] - range[0], 0);
+  }
   let lastTick = performance.now();
   let lastActivity = lastTick;
   let completed = false;
@@ -26,12 +41,21 @@
     const viewport = document.documentElement.clientHeight;
     const intersects = rect.bottom > 0 && rect.top < viewport;
     if (visible() && intersects && now - lastActivity <= 60000) {
-      activeMs += Math.min(now - lastTick, 1500);
+      const elapsed = Math.min(now - lastTick, 1500);
+      activeMs += elapsed;
+      const line = Math.max(0, rect.top) + (Math.min(viewport, rect.bottom) - Math.max(0, rect.top)) / 2;
+      let section = "intro";
+      for (const heading of headings) {
+        if (heading.getBoundingClientRect().top <= line) section = heading.id;
+      }
+      sectionMs.set(section, (sectionMs.get(section) || 0) + elapsed);
     }
     lastTick = now;
     if (!visible() || !intersects || rect.height <= 0) return;
 
-    const depth = Math.min(100, Math.max(0, 100 * (viewport - rect.top) / rect.height));
+    const start = Math.max(0, -rect.top / rect.height);
+    const end = Math.min(1, (viewport - rect.top) / rect.height);
+    const depth = 100 * recordCoverage(start, end);
     for (const percent of [25, 50, 75, 90]) {
       if (depth >= percent && !milestones.has(percent)) {
         milestones.add(percent);
@@ -51,6 +75,14 @@
 
   let reportedSeconds = 0;
   function report() {
+    for (const [section, ms] of sectionMs) {
+      const seconds = Math.floor(ms / 1000);
+      const previous = sectionReported.get(section) || 0;
+      if (seconds > previous) {
+        send("article_section_time", { section_id: section, section_active_seconds: seconds - previous });
+        sectionReported.set(section, seconds);
+      }
+    }
     const seconds = Math.floor(activeMs / 1000);
     if (seconds > reportedSeconds) {
       send("article_read_time", { active_read_seconds: seconds - reportedSeconds });
@@ -73,6 +105,13 @@
   window.setInterval(report, 15000);
 
   document.addEventListener("click", (event) => {
+    const tocLink = event.target.closest?.('.article-toc a[href^="#"]');
+    if (tocLink) {
+      const id = decodeURIComponent(tocLink.hash.slice(1));
+      const index = headings.findIndex(heading => heading.id === id);
+      send("article_toc_click", { section_id: id, section_index: index + 1 });
+      return;
+    }
     const link = event.target.closest?.(".related-posts .editorial-card__title a");
     if (!link) return;
     const destination = new URL(link.href, location.href);
