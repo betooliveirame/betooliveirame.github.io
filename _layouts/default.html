@@ -7,6 +7,9 @@
   <body class="page{% if page.layout == 'post' %} editorial-post-page{% elsif page.layout == 'tag' %} editorial-tag-page{% endif %}{% if page.bodyClass %} {{ page.bodyClass }}{% endif %}">
     <div class="editorial-shell">
       {% include header.html %}
+      {% if page.layout == 'post' %}
+        {% include article-toc-controls.html %}
+      {% endif %}
       <main id="main-content">
         {{ content }}
       </main>
