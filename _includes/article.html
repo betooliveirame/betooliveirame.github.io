@@ -1,10 +1,19 @@
 <article class="editorial-article">
+  <div class="article-toc-rail" hidden>
+    <div class="article-toc-rail__sticky">
+      <div class="article-toc-rail__progress">
+        <label for="article-progress">Progresso da leitura</label>
+        <span aria-hidden="true">0%</span>
+        <progress id="article-progress" max="100" value="0"></progress>
+      </div>
+    </div>
+  </div>
   <header class="editorial-article__header">
     {% assign primary_topic = include.post.editorial_tags | default: include.post.tags | first %}
     {% if primary_topic %}
       <p class="editorial-article__topic">{% include editorial-topic.html topic=primary_topic %}</p>
     {% endif %}
-    <h1 class="editorial-article__title">{{ include.post.title | escape }}</h1>
+    <h1 class="editorial-article__title" id="inicio-do-artigo">{{ include.post.title | escape }}</h1>
     {% if include.post.editorial_cover and include.post.excerpt %}
       <p class="editorial-article__deck">{{ include.post.excerpt | strip_html | normalize_whitespace | escape }}</p>
     {% endif %}
@@ -13,9 +22,7 @@
   {% if include.post.editorial_cover %}
     <img class="editorial-cover" src="{{ include.post.editorial_cover | prepend: '/assets/images/' | relative_url }}" alt="{{ include.post.editorial_cover_alt | escape }}" width="816" height="459">
   {% endif %}
-  <div class="post-content">
-    {{ include.post.content }}
-  </div>
+  <div class="post-content">{{ include.post.content }}</div>
   <footer class="editorial-article__end">
     {% if include.post.tags.size > 0 %}
       <p class="editorial-topics">

@@ -2,7 +2,7 @@
 const backToTopButton = document.getElementById("btn-back-to-top");
 
 function toggleButtonVisibility() {
-  backToTopButton.style.display = (window.scrollY > 20) ? "block" : "none";
+  backToTopButton.classList.toggle("is-visible", window.scrollY > 20);
 }
 
 if (backToTopButton) {
