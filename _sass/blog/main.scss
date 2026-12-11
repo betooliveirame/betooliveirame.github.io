@@ -882,7 +882,7 @@
   scroll-padding-bottom: var(--article-toc-clearance);
 
   .editorial-shell {
-    padding-bottom: max(var(--article-toc-clearance), 36px);
+    padding-bottom: var(--article-toc-clearance);
   }
 
   .article-toc-controls {
@@ -933,7 +933,7 @@
   color: var(--editorial-text);
 
   &::backdrop {
-    background: rgb(0 0 0 / 55%);
+    background: rgba(0, 0, 0, 0.55);
   }
 
   &::before {
